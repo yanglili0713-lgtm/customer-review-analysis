@@ -1,0 +1,102 @@
+{
+  "model_name": "tfidf_linear_svm",
+  "params": {
+    "max_features": 30000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "C": 1.0,
+    "seed": 42
+  },
+  "train_size": 15994,
+  "valid_size": 3999,
+  "test_size": 1999,
+  "feature_dim": 30000,
+  "valid_metrics": {
+    "accuracy": 0.7542,
+    "macro_f1": 0.6874,
+    "weighted_f1": 0.7428,
+    "per_class_metrics": {
+      "negative": {
+        "precision": 0.7891355140186916,
+        "recall": 0.8454317897371715,
+        "f1-score": 0.8163141993957704,
+        "support": 1598.0
+      },
+      "neutral": {
+        "precision": 0.509090909090909,
+        "recall": 0.3594351732991014,
+        "f1-score": 0.4213694507148232,
+        "support": 779.0
+      },
+      "positive": {
+        "precision": 0.7973517559009787,
+        "recall": 0.8538840937114673,
+        "f1-score": 0.8246501935099733,
+        "support": 1622.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1351,
+        146,
+        101
+      ],
+      [
+        248,
+        280,
+        251
+      ],
+      [
+        113,
+        124,
+        1385
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.7679,
+    "macro_f1": 0.6955,
+    "weighted_f1": 0.7573,
+    "per_class_metrics": {
+      "negative": {
+        "precision": 0.8222958057395143,
+        "recall": 0.8703271028037384,
+        "f1-score": 0.8456299659477866,
+        "support": 856.0
+      },
+      "neutral": {
+        "precision": 0.49814126394052044,
+        "recall": 0.3611859838274933,
+        "f1-score": 0.41875,
+        "support": 371.0
+      },
+      "positive": {
+        "precision": 0.7961165048543689,
+        "recall": 0.8497409326424871,
+        "f1-score": 0.8220551378446115,
+        "support": 772.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        745,
+        61,
+        50
+      ],
+      [
+        119,
+        134,
+        118
+      ],
+      [
+        42,
+        74,
+        656
+      ]
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "model_name": "tfidf_logistic_regression",
+  "params": {
+    "max_features": 30000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "max_iter": 1000,
+    "C": 1.0,
+    "seed": 42
+  },
+  "train_size": 15994,
+  "valid_size": 3999,
+  "test_size": 1999,
+  "feature_dim": 30000,
+  "valid_metrics": {
+    "accuracy": 0.7644,
+    "macro_f1": 0.6891,
+    "weighted_f1": 0.7468,
+    "per_class_metrics": {
+      "negative": {
+        "precision": 0.7870422535211268,
+        "recall": 0.8742177722152691,
+        "f1-score": 0.8283427216128076,
+        "support": 1598.0
+      },
+      "neutral": {
+        "precision": 0.5691609977324263,
+        "recall": 0.32220795892169446,
+        "f1-score": 0.41147540983606556,
+        "support": 779.0
+      },
+      "positive": {
+        "precision": 0.7902411665731912,
+        "recall": 0.8686806411837238,
+        "f1-score": 0.8276064610866373,
+        "support": 1622.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        1397,
+        92,
+        109
+      ],
+      [
+        263,
+        251,
+        265
+      ],
+      [
+        115,
+        98,
+        1409
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.7819,
+    "macro_f1": 0.698,
+    "weighted_f1": 0.7633,
+    "per_class_metrics": {
+      "negative": {
+        "precision": 0.8162393162393162,
+        "recall": 0.8925233644859814,
+        "f1-score": 0.8526785714285714,
+        "support": 856.0
+      },
+      "neutral": {
+        "precision": 0.5742574257425742,
+        "recall": 0.31266846361185985,
+        "f1-score": 0.4048865619546248,
+        "support": 371.0
+      },
+      "positive": {
+        "precision": 0.7932636469221835,
+        "recall": 0.8847150259067358,
+        "f1-score": 0.8364972443355787,
+        "support": 772.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        764,
+        43,
+        49
+      ],
+      [
+        126,
+        116,
+        129
+      ],
+      [
+        46,
+        43,
+        683
+      ]
+    ]
+  }
+}

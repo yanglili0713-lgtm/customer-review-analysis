@@ -1,0 +1,32 @@
+{
+  "source": "hf",
+  "seed": 42,
+  "train_raw_size": 20000,
+  "test_raw_size": 2000,
+  "train_size": 15994,
+  "valid_size": 3999,
+  "test_size": 1999,
+  "train_sentiment_distribution": {
+    "positive": 6485,
+    "negative": 6392,
+    "neutral": 3117
+  },
+  "valid_sentiment_distribution": {
+    "positive": 1622,
+    "negative": 1598,
+    "neutral": 779
+  },
+  "test_sentiment_distribution": {
+    "negative": 856,
+    "positive": 772,
+    "neutral": 371
+  },
+  "negative_issue_distribution_train": {
+    "service": 2556,
+    "other_negative": 874,
+    "price": 841,
+    "waiting_time": 813,
+    "product_quality": 707,
+    "environment": 601
+  }
+}

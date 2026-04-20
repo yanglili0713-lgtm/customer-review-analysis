@@ -1,0 +1,78 @@
+{
+  "model_name": "microsoft/deberta-v3-base",
+  "params": {
+    "epochs": 1,
+    "train_bs": 4,
+    "eval_bs": 8,
+    "grad_accum": 1,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_steps": 100,
+    "max_length": 128,
+    "seed": 42,
+    "use_class_weight": true,
+    "class_weights": [
+      0.749642014503479,
+      1.496483325958252,
+      0.7538745999336243
+    ],
+    "fp16": true
+  },
+  "train_size": 4000,
+  "valid_size": 1000,
+  "test_size": 1000,
+  "valid_metrics": {
+    "eval_loss": 0.5991092324256897,
+    "eval_accuracy": 0.814,
+    "eval_macro_f1": 0.779270091421282,
+    "eval_weighted_f1": 0.8144001175985968,
+    "eval_runtime": 2.3925,
+    "eval_samples_per_second": 417.973,
+    "eval_steps_per_second": 52.247,
+    "epoch": 1.0
+  },
+  "test_metrics": {
+    "eval_loss": 0.6196191310882568,
+    "eval_accuracy": 0.808,
+    "eval_macro_f1": 0.7616218633878388,
+    "eval_weighted_f1": 0.8113402727481441,
+    "eval_runtime": 2.3975,
+    "eval_samples_per_second": 417.095,
+    "eval_steps_per_second": 52.137,
+    "epoch": 1.0
+  },
+  "valid_confusion_matrix": [
+    [
+      351,
+      46,
+      8
+    ],
+    [
+      52,
+      123,
+      31
+    ],
+    [
+      10,
+      39,
+      340
+    ]
+  ],
+  "test_confusion_matrix": [
+    [
+      388,
+      55,
+      12
+    ],
+    [
+      41,
+      103,
+      33
+    ],
+    [
+      11,
+      40,
+      317
+    ]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "model_name": "tfidf_logistic_regression_balanced",
+  "best_neutral_margin": 0.02,
+  "valid_accuracy": 0.7512,
+  "valid_macro_f1": 0.7171,
+  "test_accuracy": 0.7654,
+  "test_macro_f1": 0.7293,
+  "valid_confusion_matrix": [
+    [
+      1277,
+      258,
+      63
+    ],
+    [
+      172,
+      454,
+      153
+    ],
+    [
+      85,
+      264,
+      1273
+    ]
+  ],
+  "test_confusion_matrix": [
+    [
+      693,
+      131,
+      32
+    ],
+    [
+      67,
+      227,
+      77
+    ],
+    [
+      33,
+      129,
+      610
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+顾客评论与体验问题归因分析 - 基线结果解读
+
+1. 数据概况
+- train: 15994
+- valid: 3999
+- test: 1999
+
+2. 情感分布
+- train: {'positive': 6485, 'negative': 6392, 'neutral': 3117}
+- valid: {'positive': 1622, 'negative': 1598, 'neutral': 779}
+- test: {'negative': 856, 'positive': 772, 'neutral': 371}
+
+3. 基线模型表现（TF-IDF + Logistic Regression）
+- valid accuracy: 0.7644
+- valid macro_f1: 0.6891
+- test accuracy: 0.7819
+- test macro_f1: 0.698
+
+4. 结果解读
+- 模型在 negative / positive 两类上的表现明显高于 neutral，这说明中性评论边界更模糊，容易被正负类吸收。
+- 测试集 accuracy 达到 0.7819，macro_f1 达到 0.698，说明作为基线模型已经具备稳定的三分类能力。
+- 当前规则归因结果显示，负面评论中出现最多的问题类别为：service。
+
+5. 后续改进方向
+- 可进一步引入更强的文本表示模型，如 BERT / DistilBERT。
+- 可将问题归因从规则匹配升级为监督分类或多标签分类。
+- 可增加误判样本分析，重点观察 neutral 被误分为 positive/negative 的文本模式。

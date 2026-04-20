@@ -1,0 +1,77 @@
+{
+  "base_model_name": "Qwen/Qwen2.5-0.5B",
+  "adapter_dir": "/root/code/customer-review-analysis/experiments/qwen_lora_sentiment/outputs/adapter",
+  "params": {
+    "epochs": 2,
+    "train_bs": 4,
+    "eval_bs": 8,
+    "grad_accum": 2,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_steps": 50,
+    "max_length": 256,
+    "seed": 42,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "fp16": false,
+    "bf16": true
+  },
+  "train_size": 4000,
+  "valid_size": 1000,
+  "test_size": 1000,
+  "valid_metrics": {
+    "eval_loss": 0.5160226821899414,
+    "eval_accuracy": 0.799,
+    "eval_macro_f1": 0.7603297125693341,
+    "eval_weighted_f1": 0.7987882864599444,
+    "eval_runtime": 4.3488,
+    "eval_samples_per_second": 229.949,
+    "eval_steps_per_second": 28.744,
+    "epoch": 2.0
+  },
+  "test_metrics": {
+    "eval_loss": 0.48134857416152954,
+    "eval_accuracy": 0.799,
+    "eval_macro_f1": 0.7464413278425478,
+    "eval_weighted_f1": 0.8016200139454758,
+    "eval_runtime": 4.3223,
+    "eval_samples_per_second": 231.358,
+    "eval_steps_per_second": 28.92,
+    "epoch": 2.0
+  },
+  "valid_confusion_matrix": [
+    [
+      348,
+      49,
+      8
+    ],
+    [
+      60,
+      114,
+      32
+    ],
+    [
+      12,
+      40,
+      337
+    ]
+  ],
+  "test_confusion_matrix": [
+    [
+      393,
+      48,
+      14
+    ],
+    [
+      45,
+      95,
+      37
+    ],
+    [
+      8,
+      49,
+      311
+    ]
+  ]
+}
